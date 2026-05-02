@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dunigan Enterprises LLC</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Montserrat',sans-serif;background:#000;color:#fff}
+
+:root{
+  --gold:#d4af37;
+  --gold-dark:#a67c00;
+}
+
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:10px 30px;background:#000;border-bottom:1px solid var(--gold-dark);font-size:14px}
+.topbar span{margin-right:20px}
+.call-btn{background:linear-gradient(135deg,var(--gold),var(--gold-dark));padding:10px 18px;border-radius:5px;color:#000;font-weight:600}
+
+.header{display:flex;justify-content:space-between;align-items:center;padding:20px 30px;background:#000;position:sticky;top:0;z-index:1000;border-bottom:1px solid var(--gold-dark)}
+.logo img{height:65px}
+.nav a{color:var(--gold);margin:0 12px;text-decoration:none;font-weight:600}
+.nav a:hover{color:#fff}
+
+.hero{display:grid;grid-template-columns:30% 35% 35%}
+.hero-left{padding:40px 30px;border-right:1px solid var(--gold-dark)}
+.hero-left h1{color:var(--gold);margin-bottom:15px}
+.hero-left p{margin-bottom:15px;color:#ccc}
+.hero-left li{margin:10px 0}
+.hero-left i{color:var(--gold)}
+
+.btn{padding:12px 18px;border:none;margin-top:15px;font-weight:600;border-radius:4px;cursor:pointer}
+.btn.gold{background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:#000}
+.btn.dark{background:#111;color:var(--gold);border:1px solid var(--gold-dark)}
+
+.hero img{width:100%;height:100%;object-fit:cover}
+
+.fix-row{display:flex;justify-content:space-around;padding:20px;border-top:1px solid var(--gold-dark);border-bottom:1px solid var(--gold-dark)}
+.fix-item{text-align:center;color:var(--gold)}
+.fix-item img{width:60px;height:60px;border-radius:50%;border:2px solid var(--gold);margin-bottom:8px;object-fit:cover}
+
+.section{padding:50px 30px;border-top:1px solid var(--gold-dark)}
+.section h2{color:var(--gold);margin-bottom:20px}
+.card{background:#0a0a0a;padding:20px;border:1px solid var(--gold-dark);border-radius:8px}
+.price{color:var(--gold);font-size:22px;margin:10px 0}
+
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+
+.footer{padding:20px;text-align:center;border-top:1px solid var(--gold-dark);color:var(--gold)}
+
+@media(max-width:900px){
+.hero{grid-template-columns:1fr}
+.grid-2,.grid-4{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <div>
+    <span><i class="fa fa-phone"></i> 662-402-9032</span>
+    <span><i class="fa fa-envelope"></i> dianamahmah55@gmail.com</span>
+    <span><i class="fa fa-location-dot"></i> Cleveland, MS</span>
+  </div>
+  <div class="call-btn">CALL NOW</div>
+</div>
+
+<div class="header">
+  <div class="logo">
+    <img src="./logo.png" alt="Dunigan Enterprises Logo">
+  </div>
+  <div class="nav">
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#services">SERVICES</a>
+    <a href="#pricing">PRICING</a>
+    <a href="#request">REQUEST</a>
+  </div>
+</div>
+
+<!-- HOME -->
+<section id="home" class="hero">
+  <div class="hero-left">
+    <h1>IT SOLUTIONS THAT KEEP YOU RUNNING</h1>
+    <p>Reliable repair, networking, and security solutions.</p>
+    <ul>
+      <li><i class="fa fa-check"></i> Computer Repair</li>
+      <li><i class="fa fa-check"></i> Network Setup</li>
+      <li><i class="fa fa-check"></i> Virus Removal</li>
+    </ul>
+    <button class="btn gold">REQUEST SERVICE</button>
+  </div>
+  <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8">
+  <img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87">
+</section>
+
+<div class="fix-row">
+  <div class="fix-item"><img src="https://images.unsplash.com/photo-1585079542156-2755d9c8a094"><p>Malware</p></div>
+  <div class="fix-item"><img src="https://images.unsplash.com/photo-1584438784894-089d6a62b8fa"><p>Virus</p></div>
+  <div class="fix-item"><img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f"><p>Ransomware</p></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+<h2>ABOUT US</h2>
+<p style="max-width:900px;color:#ccc;line-height:1.7">
+For over 20 years, our business has been built on one simple idea: people deserve reliable, honest, and straightforward IT support. What started as a small, family-run operation has grown through long-term relationships, repeat clients, and a reputation for getting the job done right. As a husband-and-wife team, we take a personal, hands-on approach to every project. We know that technology can be frustrating when it’s not working—and critical when it is. That’s why we focus on clear communication, practical solutions, and dependable service you can trust. Over the years, we’ve provided a wide range of IT services to individuals and businesses alike. Our experience includes networking setup and troubleshooting, programming solutions, custom PC building, security camera installation, hardware repairs and parts replacement, virus and malware removal, and software installation. Whether it’s a simple fix or a full system setup, we approach every job with the same level of care and attention to detail. Technology is always evolving, and we make it a priority to stay current so we can offer effective, up-to-date solutions. But what hasn’t changed is our commitment to our clients—being responsive, honest, and easy to work with. When you choose us, you’re not just getting IT support—you’re working with a team that treats your technology like it matters, because it does.
+</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+<h2>SERVICES</h2>
+<div class="grid-2" style="color:#ccc">
+
+<div>
+<h3 style="color:var(--gold)">Hardware Services (Physical Components)</h3>
+<ul>
+<li>Hardware Repair & Replacement: Fixing broken laptop screens, replacing faulty motherboards, power supplies, RAM, and hard drives.</li>
+<li>Peripheral Repair: Troubleshooting and fixing printers, scanners, monitors, mice, and keyboards.</li>
+<li>Preventive Maintenance: Cleaning components, applying thermal paste, replacing fans.</li>
+<li>Component Upgrades: Installing SSDs, upgrading RAM, improving graphics.</li>
+</ul>
+
+<h3 style="color:var(--gold);margin-top:20px">Software Services</h3>
+<ul>
+<li>Operating System Support: Reinstalling and repairing Windows, macOS, Linux.</li>
+<li>Virus & Malware Removal: Cleaning systems and securing devices.</li>
+<li>Software Installation & Configuration</li>
+</ul>
+</div>
+
+<div>
+<h3 style="color:var(--gold)">Network & Connectivity</h3>
+<ul>
+<li>Network Troubleshooting: Fixing internet and Wi-Fi issues.</li>
+<li>Hardware Configuration: Routers, switches, modems, firewalls.</li>
+<li>Remote Access Setup: VPNs and remote desktop access.</li>
+</ul>
+
+<h3 style="color:var(--gold);margin-top:20px">Data & System Management</h3>
+<ul>
+<li>System Optimization: Improve speed and performance.</li>
+</ul>
+
+<h3 style="color:var(--gold);margin-top:20px">Support & Administrative</h3>
+<ul>
+<li>Technical Support (Help Desk)</li>
+<li>System Deployment & Training</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="section">
+<h2>PRICING</h2>
+<div class="grid-4">
+
+<div class="card">
+<h3>Residential (One-Time)</h3>
+<p class="price">$50</p>
+<p>Standard computer service.</p>
+</div>
+
+<div class="card">
+<h3>Residential Monthly</h3>
+<p class="price">$40/month</p>
+<p>Covers any computer or network issues you are experiencing.</p>
+</div>
+
+<div class="card">
+<h3>Business Contracts</h3>
+<p class="price">Starting at $300/month</p>
+<p>Basic IT services for businesses.</p>
+</div>
+
+<div class="card">
+<h3>Parts Replacement Plan</h3>
+<p class="price">$500/month</p>
+<p>Full computer replacement, motherboard repairs, or complete rebuilds if systems fail.</p>
+</div>
+
+</div>
+</section>
+
+<!-- REQUEST -->
+<section id="request" class="section">
+<h2>REQUEST SERVICE</h2>
+<form action="https://formspree.io/f/yourcode" method="POST" style="max-width:600px;display:flex;flex-direction:column;gap:10px">
+<input type="text" name="name" placeholder="Name" required>
+<input type="email" name="email" placeholder="Email" required>
+<textarea name="message" placeholder="Describe issue"></textarea>
+<button class="btn gold">SUBMIT</button>
+</form>
+</section>
+
+<div class="footer">Dunigan Enterprises LLC • Cleveland, MS</div>
+
+</body>
+</html>
